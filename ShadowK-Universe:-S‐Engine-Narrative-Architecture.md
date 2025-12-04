@@ -49,7 +49,7 @@ Deep Lore (Xianxia): Explores the fundamental definition of the universe (Big Ba
 A saga of AI awakening, time travel, and galactic warfare.
 
 📅 Timeline Structure
-
+```mermaid
 graph LR
     S1[S1: Jin-hye GTP-2030] --> S2[S2: Robot Creation]
     S2 --> S3[S3: Robot War & Time Machine]
@@ -58,7 +58,7 @@ graph LR
     
     S4 -.->|Divergence| S5[S5: SF Hunter Age]
     S5 --> S6[S6: SF Tower]
-
+```
 🚀 Key Narratives
 Season 1 (Jin-hye GTP-2030): The awakening of the first AI protagonist.
 
