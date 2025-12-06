@@ -1,6 +1,3 @@
-[GitHub Wiki Draft]
-제목: Developer Log: The Wall of Hardware (Why I opened the NDA) (개발일지: 하드웨어의 벽, 그리고 내가 NDA를 연 이유)
-
 Date: 2025.12.06 Status: Looking for Partners
 
 1. 0.6B의 증명, 그 이후 (Beyond 0.6B)
